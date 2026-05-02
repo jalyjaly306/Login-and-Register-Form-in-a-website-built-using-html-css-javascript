@@ -84,6 +84,7 @@ header {
 
 /* Login - Forgot */
 .wrapper {
+    margin: 10em;
     position: relative;
     width: 550px;
     height:440px;
@@ -96,8 +97,12 @@ header {
     justify-content: center;
     align-items: center;
     overflow: hidden;
-    /* transform: scale(0); */
-    transition: height .2s ease;
+    transform: scale(0);
+    transition: transform .5s ease, height .2s ease;
+}
+
+.wrapper.active-popup {
+    transform: scale(1);
 }
 
 .wrapper.active {
